@@ -1,1 +1,1 @@
-# wastezero-full-stack
+# @learning-full-stack
